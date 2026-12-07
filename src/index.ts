@@ -27,6 +27,8 @@ import type { Results } from './linter/result.js';
 // eslint-disable-next-line e18e/ban-dependencies -- type-only import of the same cosmiconfig dependency justified above
 import type { CosmiconfigResult } from 'cosmiconfig';
 import type { CommitToLint, ICommitFetcher } from './types.js';
+
+export type { CommitToLint, ICommitFetcher } from './types.js';
 import type { LintStrategyName } from './strategies/index.js';
 
 const PLURAL_RULES = new Intl.PluralRules('en');
