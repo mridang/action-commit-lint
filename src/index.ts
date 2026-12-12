@@ -389,7 +389,7 @@ function assertUsableConfig(
  * await run();
  * ```
  */
-export async function run(
+export async function runCheck(
   ghCtx = createContext(),
   commitFetcherFactory: (event: string) => ICommitFetcher | null = (
     event: string,
